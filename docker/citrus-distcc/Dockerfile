@@ -1,4 +1,4 @@
-FROM gentoo/stage3:musl
+FROM gentoo/stage3:musl-20261130
 
 LABEL maintainer="mr-james-moriarty <mrjamesmoriarty4096@gmail.com>"
 LABEL author="mr-james-moriarty <mrjamesmoriarty4096@gmail.com>"
